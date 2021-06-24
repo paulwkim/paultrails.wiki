@@ -19,7 +19,7 @@
 ## 6. Search Trails (7/19/2021, 1.5 days)
 - Users can search for parks or hikes using a text search bar
 - Users can use filters to search for parks or hikes (eg. length, location, etc.)
-## Production README (7/19/2021, 0.5 days)
+## 7. Production README (7/19/2021, 0.5 days)
 
 # Bonus Features
 ## User Profile
