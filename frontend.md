@@ -1,0 +1,20 @@
+- `/`
+  - `HomePage`
+  - `Search`
+- `/signup`
+  - `SessionForm`
+- `/login`
+  - `SessionForm`
+- `/parks/:park_name`
+  - `Park`
+  - `TrailItem`
+- `/trail/:trail_name`
+  - `Trail`
+  - `ReviewForm`
+  - `ReviewItem`
+- `/members/:id`
+  - `Profile`
+- `my/profile/edit`
+  - `ProfileForm`
+- `/my/review/:id/edit`
+  - `ReviewForm`
