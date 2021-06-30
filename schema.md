@@ -26,9 +26,11 @@
 |---|---|---|
 | id | integer | not null, primary key |
 | name | string | not null, indexed |
+| summary | text | not null |
 | description | text | not null |
 | difficulty | string | not null |
 | length | float | not null |
+| elevation_gain | integer | not null |
 | route_type | string | not null |
 | park_id | integer | not null, indexed |
 | created_at | datetime | not null |
