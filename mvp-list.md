@@ -26,7 +26,6 @@ PaulTrails is a clone of [AllTrails](https://www.alltrails.com/) - an applicatio
 
 ## 6. Search (7/19/2021, 1.5 days)
 - Users can search for parks or trails using a text search bar
-- Users can use filters to search for parks or trails (eg. length, difficulty, etc.)
 
 ## 7. Production README (7/19/2021, 0.5 days)
 
