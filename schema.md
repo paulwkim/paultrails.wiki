@@ -7,8 +7,8 @@
 | last_name | string | not null |
 | password_digest| string | not null |
 | session_token| string | not null, indexed, unique |
-| created_at| datetime| not null |
-| updated_at| datetime| not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 # parks
 | column name | data type | details |
@@ -16,17 +16,20 @@
 | id | integer | not null, primary key |
 | name | string | not null |
 | description | text | not null |
-| created_at | datetime| not null |
-| updated_at | datetime| not null |
+| park_type | string | not null |
+| contact | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 # trails
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| name | string | not null |
+| name | string | not null, indexed |
 | description | text | not null |
 | difficulty | string | not null |
 | length | float | not null |
+| route_type | string | not null |
 | park_id | integer | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -37,8 +40,8 @@
 |---|---|---|
 | id | integer | not null, primary key |
 | rating | integer | not null |
-| date | date | not null |
-| description | text | not null |
+| activity_date | date | not null |
+| review_description | text | not null |
 | user_id | integer | not null, indexed |
 | trail_id | integer | not null, indexed |
 | created_at | datetime | not null |
@@ -50,7 +53,7 @@
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| date | date | not null |
+| photo_date | date | not null |
 | caption | string | not null |
 | user_id | integer | not null, indexed |
 | trail_id | integer | not null, indexed |
