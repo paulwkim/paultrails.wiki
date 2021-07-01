@@ -1,3 +1,6 @@
+# HTML 
+- `GET /StaticPagesController#root`
+
 # API Endpoints
 ## `session`
 - `POST /api/session` - logs a user in
