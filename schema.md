@@ -60,8 +60,10 @@
 | photo_date | date | not null |
 | caption | string | not null |
 | user_id | integer | not null, indexed |
+| park_id | integer | not null, indexed |
 | trail_id | integer | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 - `user_id` references `users`
+- `park_id` references `parks`
 - `trail_id` references `trails`
