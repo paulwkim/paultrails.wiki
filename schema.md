@@ -16,8 +16,8 @@
 | id | integer | not null, primary key |
 | name | string | not null |
 | description | text | not null |
-| park_type | string | not null |
-| contact | string | not null |
+| lat | float | not null |
+| long | float | not null | 
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -32,6 +32,8 @@
 | length | float | not null |
 | elevation_gain | integer | not null |
 | route_type | string | not null |
+| lat | float | not null |
+| long | float | not null | 
 | park_id | integer | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
