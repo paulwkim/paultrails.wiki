@@ -1,20 +1,24 @@
 - `/`
-  - `HomePage`
-  - `Search`
+  - Homepage
+  - SearchComponent
 - `/signup`
-  - `SessionForm`
+  - SessionForm
 - `/login`
-  - `SessionForm`
+  - SessionForm
 - `/parks/:park_name`
-  - `Park`
-  - `TrailItem`
+  - ParkComponent
+  - TrailIndex
+    - TrailIndexItem
 - `/trail/:trail_name`
-  - `Trail`
-  - `ReviewForm`
-  - `ReviewItem`
+  - TrailComponent
+    - ReviewForm
+    - ReviewIndex
+      - ReviewIndexItem
 - `/members/:id`
-  - `Profile`
-- `my/profile/edit`
-  - `ProfileForm`
+  - ProfileComponent
+- `/members/:id/reviews`
+  - ReviewIndex
+- `/my/profile/edit`
+  - ProfileForm
 - `/my/review/:id/edit`
-  - `ReviewForm`
+  - ReviewForm
