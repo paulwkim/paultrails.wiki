@@ -11,9 +11,9 @@
     - TrailIndexItem
 - `/trail/:trail_name`
   - TrailComponent
-    - ReviewForm
-    - ReviewIndex
-      - ReviewIndexItem
+  - ReviewForm
+  - ReviewIndex
+    - ReviewIndexItem
 - `/members/:id`
   - ProfileComponent
 - `/members/:id/reviews`
