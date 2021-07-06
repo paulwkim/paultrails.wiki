@@ -27,7 +27,7 @@
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| name | string | not null, indexed |
+| name | string | not null|
 | summary | text | not null |
 | description | text | not null |
 | difficulty | string | not null |
