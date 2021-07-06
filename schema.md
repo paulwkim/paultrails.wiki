@@ -18,6 +18,8 @@
 | description | text | not null |
 | lat | float | not null |
 | long | float | not null | 
+| acreage | string | not null |
+| contact | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
