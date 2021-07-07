@@ -10,7 +10,7 @@ PaulTrails is a clone of [AllTrails](https://www.alltrails.com/) - an applicatio
 
 ## 3. Parks (07/09/2021, 2 days)
 - Parks have individual detail pages
-- Parks have individual trails listed, from most to least popular 
+- Parks have individual trails listed
 - Parks have photos of the park 
 - Parks have map of the park with park trails
 
