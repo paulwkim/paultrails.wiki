@@ -12,15 +12,14 @@ PaulTrails is a clone of [AllTrails](https://www.alltrails.com/) - an applicatio
 - Parks have individual detail pages
 - Parks have individual trails listed
 - Parks have photos of the park 
-- Parks have map of the park with park trails
+- Parks have map of the park
 
 ## 4. Trails (07/13/2021, 2 days)
 - Trails have individual detail pages
-- Trails have basic map of trail
-- Trails have button for driving directions to trail
+- Trails have photos of the trail
+- Trails have map of the trail
 
-## 5. Reviews/Photos (7/15/2021, 2 days)
-- Users can upload photos for individual trails
+## 5. Reviews (7/15/2021, 2 days)
 - Users can leave reviews on individual trails
 - Users can edit and delete their own reviews
 
@@ -30,6 +29,9 @@ PaulTrails is a clone of [AllTrails](https://www.alltrails.com/) - an applicatio
 ## 7. Production README (7/19/2021, 0.5 days)
 
 # Bonus Features
+## Maps
+- Users can see a map of where a park/trail is located
+
 ## User Profile
 - Users can add a trail to their favorites
 - Users can view their favorite trails
